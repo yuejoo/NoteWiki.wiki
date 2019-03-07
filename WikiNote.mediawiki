@@ -1,29 +1,29 @@
 __TOC__
 = Design =
 == 1. Introduction ==
-The wiki describes the design of the WikiNote. WikiNote provide the user the different UX of the wiki/note for personal business and 
-=== A. UseCase ===
+The wiki describes the design of the WikiNote. WikiNote provide the user the different UX of the wiki/note for personal business and life usage.
+===A. UseCase===
 ==== In Scope ====
-* {{{User}}} login the page as the user.
-* {{{User}}} could give the permission to any other users to view/edit his created pages.
-* {{{User}}} create the new page using the MediaWiki format.
-* {{{User}}} edit the existing page.
-* {{{User}}} view the created pages by different modes.
-* {{{User}}} view the single created page.
-* {{{Service}}} return the corresponding data accordingly.
-* {{{Service}}} is distributed.
-* {{{Service}}} has high availabilities.
-* {{{Service}}} has the scalable database for user's usage.
+* User login the page as the user.
+* User could give the permission to any other users to view/edit his created pages.
+* User create the new page using the MediaWiki format.
+* User edit the existing page.
+* User view the created pages by different modes.
+* User view the single created page.
+* Service return the corresponding data accordingly.
+* Service is distributed.
+* Service has high availabilities.
+* Service has the scalable database for user's usage.
 ==== Out of Scope ====
-* {{{Service}} has exposed API for the other users.
+* Service}} has exposed API for the other users.
 === B. Assumption and Constraints ===
 * State assumptions:
-** 1. 10000 users
-** 2. 20:1 read/write ratio
+* 1. 10000 users
+* 2. 20:1 read/write ratio
 * Calculate usage:
-** Base state:
-*** 1. 100 pages created by the user per month.
-*** 2. 2000 pages viewed by the user per month.
+* Base state:
+** 1. 100 pages created by the user per month.
+** 2. 2000 pages viewed by the user per month.
 
 
 
