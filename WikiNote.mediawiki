@@ -1,3 +1,3 @@
-__NOTOC__
+__TOC__
 = Design =
 == 1. Usecase ==
