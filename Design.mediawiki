@@ -24,6 +24,8 @@ The wiki describes the design of the WikiNote. WikiNote provide the user the dif
 * Base state:
 ** 1. 100 pages created by the user per month.
 ** 2. 2000 pages viewed by the user per month.
+== High Level Design ==
+
 
 
 
