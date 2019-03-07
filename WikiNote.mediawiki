@@ -1,3 +1,12 @@
 __TOC__
 = Design =
 == 1. Usecase ==
+=== Wiki Functions ===
+* {{strong|User}login the page as the user.
+* User create the new page using the MediaWiki format.
+* User edit the existing page.
+* User view the created pages by different modes.
+* User view the single created page.
+=== 
+
+
