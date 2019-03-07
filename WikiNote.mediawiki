@@ -16,7 +16,7 @@ The wiki describes the design of the WikiNote. WikiNote provide the user the dif
 * {{{Service}}} has the scalable database for user's usage.
 ==== Out of Scope ====
 * {{{Service}} has exposed API for the other users.
-=== B. Assumption and Constraints ====
+=== B. Assumption and Constraints ===
 * State assumptions:
 ** 1. 10000 users
 ** 2. 20:1 read/write ratio
