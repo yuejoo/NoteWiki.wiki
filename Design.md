@@ -21,10 +21,9 @@ The wiki describes the design of the WikiNote. WikiNote provide the user the dif
 * State assumptions:
 * 1. 5000 users
 * 2. 20:1 read/write ratio
-* Calculate usage:
-* Base state:
-** 1. 100 pages created by the user per month.
-** 2. 10000 pages viewed by the user per month.
+* Calculated state:
+* 1. 100 pages created by the user per month.
+* 2. 10000 pages viewed by the user per month.
 ## High Level Design
 ![alt text][HighLevelDesign]
 
