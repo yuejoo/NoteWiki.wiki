@@ -12,9 +12,9 @@ The wiki describes the design of the WikiNote. WikiNote provide the user the dif
 * **User** view the created pages by different modes.
 * **User** view the single created page.
 * **Service** return the corresponding data accordingly.
-* **Service** is distributed.
-* **Service** has high availabilities.
-* **Service** has the scalable database for user's usage.
+* **Service** is distributed. ?
+* **Service** has high availabilities. ?
+* **Service** has the scalable database for user's usage. ?
 #### Out of Scope
 * **Service** has exposed API for the other users.
 ### B. Assumption and Constraints
