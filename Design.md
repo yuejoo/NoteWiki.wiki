@@ -29,12 +29,19 @@ The wiki describes the design of the WikiNote. WikiNote provide the user the dif
 ### Components
 #### 1. Web Server
 #### 2. Web app
+Here we choose the flask framework
 ##### Front End Layer
 The front end is rendered by flask templates.Ideally we should have the following front end pages:
-* Base: SIDE BAR AND THE BASIC WEB FRAME
-* View: INHENRITED FROM THE BASE SUIT FOR VIEWING THE CONTENT
-* Edit: INHENRITED FROM THEBASE ADJUSTED TO SHOW THE EDITING PAGE
-* Login: INHENRITED FROM THE BASE SHOWS THE LOGIN PAGE.
+* Base: Having the sidebar and the basic web frame work.
+* View: Inherited from the base page for clients to view the single content.
+* Edit: Inherited from the base page for clients to edit the page.
+* Login related: page templates for client to do the related login process.
+* Explore related: pages template for client to search and overview. 
+##### Back End layer
+* View APIs: retrieves the contents from the database in different phases.
+* Edit APIs: edit the content in the data base from the different phases.
+* Authorization related APIs: authorize the user to do allowed operations.
+* Search/Explore APIs: allow the user to do corresponding operations. 
 #### 3. Authorization
 #### 4. Database
 
