@@ -26,6 +26,11 @@ The wiki describes the design of the WikiNote. WikiNote provide the user the dif
 * 2. 10000 pages viewed by the user per month.
 ## High Level Design
 ![alt text][HighLevelDesign]
+### Components
+#### 1. Web Server
+#### 2. Web app
+#### 3. Authorization
+#### 4. Database
 
 
 
