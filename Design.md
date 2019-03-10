@@ -28,6 +28,12 @@ The wiki describes the design of the WikiNote. WikiNote provide the user the dif
 ![alt text][HighLevelDesign]
 ### Components
 #### 1. Web Server
+##### Public deploy options
+We can deploy the app through the public service. (of course not free)
+http://flask.pocoo.org/docs/1.0/deploying/#hosted-options
+##### Self hosted options
+http://flask.pocoo.org/docs/1.0/deploying/#self-hosted-options
+
 #### 2. Web App
 Here we chose the flask framework
 ##### Front End Layer
