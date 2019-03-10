@@ -34,6 +34,7 @@ The front end is rendered by flask templates.Ideally we should have the followin
 * Base: SIDE BAR AND THE BASIC WEB FRAME
 * View: INHENRITED FROM THE BASE SUIT FOR VIEWING THE CONTENT
 * Edit: INHENRITED FROM THEBASE ADJUSTED TO SHOW THE EDITING PAGE
+* Login: INHENRITED FROM THE BASE SHOWS THE LOGIN PAGE.
 #### 3. Authorization
 #### 4. Database
 
