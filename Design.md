@@ -29,6 +29,11 @@ The wiki describes the design of the WikiNote. WikiNote provide the user the dif
 ### Components
 #### 1. Web Server
 #### 2. Web app
+##### Front End Layer
+The front end is rendered by flask templates.Ideally we should have the following front end pages:
+* Base: SIDE BAR AND THE BASIC WEB FRAME
+* View: INHENRITED FROM THE BASE SUIT FOR VIEWING THE CONTENT
+* Edit: INHENRITED FROM THEBASE ADJUSTED TO SHOW THE EDITING PAGE
 #### 3. Authorization
 #### 4. Database
 
