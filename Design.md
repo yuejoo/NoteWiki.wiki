@@ -28,7 +28,7 @@ The wiki describes the design of the WikiNote. WikiNote provide the user the dif
 ![alt text][HighLevelDesign]
 ### Components
 #### 1. Web Server
-#### 2. Web app
+#### 2. Web App
 Here we chose the flask framework
 ##### Front End Layer
 The front end is rendered by flask templates.Ideally we should have the following front end pages:
