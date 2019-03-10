@@ -44,6 +44,8 @@ The front end is rendered by flask templates.Ideally we should have the followin
 * Search/Explore APIs: allow the user to do corresponding operations. 
 #### 3. Authorization
 #### 4. Database
+#### 5. Logging, configuration and messaging management.
+
 
 
 
