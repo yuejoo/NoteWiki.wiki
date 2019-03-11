@@ -70,10 +70,8 @@ Here, I'd like to chose to use two third party sign-in helper:
 * Contents
 * Contents related tables(tags, categories, views, etc....)
 * Permissions
-
 * Pros:
 * Cons:
-
 
 #### 5. Logging, configuration and messaging management.
 
