@@ -34,6 +34,8 @@ http://flask.pocoo.org/docs/1.0/deploying/#hosted-options
 ##### Self hosted options
 http://flask.pocoo.org/docs/1.0/deploying/#self-hosted-options
 
+Ideally the project should be compatible with the both options. However, considering the scale of the project, I'd choose to apply to the self-hosted option first with using Gunicorn which is suggested by Flask too.
+
 #### 2. Web App
 Here we chose the flask framework
 ##### Front End Layer
