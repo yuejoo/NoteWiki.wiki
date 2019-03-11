@@ -6,7 +6,7 @@ The wiki describes the design of the WikiNote. WikiNote provide the user the dif
 ### A. UseCase
 #### In Scope
 * **User** login the page as the user.
-* **User** could give the permission to any other users to view/edit his created pages.
+* **User** could give the permission to any other users to view/edit his created pages. (Permission)
 * **User** create the new page using the MediaWiki format.
 * **User** edit the existing page.
 * **User** view the created pages by different modes.
