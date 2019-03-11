@@ -51,6 +51,9 @@ The front end is rendered by flask templates.Ideally we should have the followin
 * Authorization related APIs: authorize the user to do allowed operations.
 * Search/Explore APIs: allow the user to do corresponding operations. 
 #### 3. Authorization
+Here, I'd like to chose to use two third party sign-in helper:
+* Google: https://developers.google.com/identity/sign-in/web/sign-in
+* Wechat: https://open.wechat.com/cgi-bin/newreadtemplate?t=overseas_open/docs/mobile/login/guide#login_guide
 #### 4. Database
 #### 5. Logging, configuration and messaging management.
 
