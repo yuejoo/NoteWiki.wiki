@@ -54,7 +54,23 @@ The front end is rendered by flask templates.Ideally we should have the followin
 Here, I'd like to chose to use two third party sign-in helper:
 * Google: https://developers.google.com/identity/sign-in/web/sign-in
 * Wechat: https://open.wechat.com/cgi-bin/newreadtemplate?t=overseas_open/docs/mobile/login/guide#login_guide
+
 #### 4. Database
+##### Requirements
+* **Put** an user's information
+* **Put** the content for the wiki.
+* **Put** related information data for the content (Categories, permissions etc.)
+* **Get** users' information
+* **Get** the single entry for one content.
+* **Get** a list of entries for some criteria.
+
+##### Option 1. SQL (Relational Data)
+###### Tables
+* Users
+* Contents
+* Contents related tables(tags, categories, views, etc....)
+
+
 #### 5. Logging, configuration and messaging management.
 
 
