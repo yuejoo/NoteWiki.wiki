@@ -64,7 +64,7 @@ Here, I'd like to chose to use two third party sign-in helper:
 * **Get** the single entry for one content.
 * **Get** a list of entries for some criteria.
 
-##### Option 1. SQL (Relational Data)
+##### Option SQL (Relational Data)
 ###### Major Objects
 Users, Contents, Permission, Categories, Tags
 ###### Tables
@@ -72,6 +72,11 @@ Users, Contents, Permission, Categories, Tags
 * Contents
 * Contents related tables(tags, categories, views, etc....)
 * Permissions
+##### Option Non SQL 
+#### Documents
+* User documents
+* Content documents
+* Folder documents
 
 #### 5. Logging, configuration and messaging management.
 ##### Login/Auth
