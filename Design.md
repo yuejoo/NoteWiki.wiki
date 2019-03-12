@@ -79,9 +79,12 @@ Users, Contents, Permission, Categories, Tags
 * Folder documents
 
 #### 5. Logging, configuration and messaging management.
+For most of those features flask supplies a log of built in features which could help me to do it easily.
 ##### Login/Auth
 * **Flask-Login** https://flask-login.readthedocs.io/en/latest/
 * **Flask-Principal** https://pythonhosted.org/Flask-Principal/
+##### Logging
+* http://flask.pocoo.org/docs/dev/logging/
 
 
 
