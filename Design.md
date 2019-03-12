@@ -65,13 +65,13 @@ Here, I'd like to chose to use two third party sign-in helper:
 * **Get** a list of entries for some criteria.
 
 ##### Option 1. SQL (Relational Data)
+###### Major Objects
+Users, Contents, Permission
 ###### Tables
 * Users
 * Contents
 * Contents related tables(tags, categories, views, etc....)
 * Permissions
-* Pros:
-* Cons:
 
 #### 5. Logging, configuration and messaging management.
 
