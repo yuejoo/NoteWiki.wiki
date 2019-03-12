@@ -74,7 +74,9 @@ Users, Contents, Permission, Categories, Tags
 * Permissions
 
 #### 5. Logging, configuration and messaging management.
-
+##### Login/Auth
+* **Flask-Login** https://flask-login.readthedocs.io/en/latest/
+* **Flask-Principal** https://pythonhosted.org/Flask-Principal/
 
 
 
