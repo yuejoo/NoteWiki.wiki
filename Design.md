@@ -66,7 +66,7 @@ Here, I'd like to chose to use two third party sign-in helper:
 
 ##### Option 1. SQL (Relational Data)
 ###### Major Objects
-Users, Contents, Permission
+Users, Contents, Permission, Categories, Tags
 ###### Tables
 * Users
 * Contents
